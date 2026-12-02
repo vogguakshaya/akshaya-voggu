@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="yss-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="28" fill="#0b1120" stroke="url(#yss-grad)" stroke-width="3" />
+  <path
+    d="M32 38L47 61V84M62 38L47 61M72 44C72 39.5 76 37 81.5 37C87 37 91 39.5 91 44C91 49.5 85 51.5 81 53C76.5 54.5 71 57 71 63C71 68 75.5 71 81.5 71C87.5 71 92 68 92 63"
+    stroke="url(#yss-grad)"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
